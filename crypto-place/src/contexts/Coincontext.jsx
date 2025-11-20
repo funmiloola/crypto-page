@@ -9,7 +9,7 @@ const CoinContextProvider = (props) => {
   const fetchAllCoin = async () => {
     const options = {
       method: "GET",
-      headers: { api_key: "CG-1DS54hdVoJcXaoc8nCRWxcXP", vs_currency: "usd" },
+      headers: { api_key:import.meta.env.VITE_API_KEY, vs_currency: "usd" },
     };
     fetch(
       `https://api.coingecko.com/api/v3/coins/markets?vs_currency=${currency.name}&ids=bitcoin&names=Bitcoin&symbols=btc&category=layer-1&price_change_percentage=1h`,

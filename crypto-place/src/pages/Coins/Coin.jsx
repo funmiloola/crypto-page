@@ -11,7 +11,7 @@ export default function Coin() {
     const options = {
       method: "GET",
       headers: {
-        api_key: "CG-1DS54hdVoJcXaoc8nCRWxcXP",
+        api_key:import.meta.env.VITE_API_KEY,
         vs_currency: "bitcoin",
       },
     };
